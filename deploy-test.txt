@@ -1,8 +1,0 @@
-NGD CRM LIVE - Auto Deploy Test
-===============================
-If you can see this file at:
-  https://ngdcrm.mobilehubs.website/deploy-test.txt
-then the automatic CODE deploy is working.
-
-Test pushed: 2026-12-09
-(safe to delete after the test)
